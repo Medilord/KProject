@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Src">
+      <UniqueIdentifier>{3b19817a-6ca2-4073-af86-3fc1adc0ba33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="resources">
+      <UniqueIdentifier>{e0dc19e8-5b31-4179-ba24-7049f4adbc5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Models">
+      <UniqueIdentifier>{6e09d514-f768-4262-a986-387364830a0d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Controller">
+      <UniqueIdentifier>{a450aabc-b5e0-4a0c-a081-d3c757193a20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\View">
+      <UniqueIdentifier>{5ddc16f3-7ca9-4986-8d3b-acc545b1f1d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Models\Storage">
+      <UniqueIdentifier>{0acfea19-4af0-4d46-9a9c-15f6feee1ecd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Models\myList.cpp">
+      <Filter>Src\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Models\Record.cpp">
+      <Filter>Src\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="Models\Storage\HashTable.cpp">
+      <Filter>Src\Models\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="Models\Storage\AVL-tree.cpp">
+      <Filter>Src\Models\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="Models\Storage\IStorage.cpp">
+      <Filter>Src\Models\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="Controller\controller.cpp">
+      <Filter>Src\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="View\mainwindow.hpp">
+      <Filter>Src\View</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\resourses\kit.ico">
+      <Filter>resources</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
