@@ -19,14 +19,35 @@
     <Filter Include="Src\Models\Storage">
       <UniqueIdentifier>{0acfea19-4af0-4d46-9a9c-15f6feee1ecd}</UniqueIdentifier>
     </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{ae9f4dd1-9f84-44bc-9e5a-794f23b790e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Models">
+      <UniqueIdentifier>{1bde2d9e-f789-416f-abea-25fa7bffaa33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Controller">
+      <UniqueIdentifier>{32f910bf-605f-4812-8628-3e759ba5d53e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\View">
+      <UniqueIdentifier>{bfb249a2-fbc5-4f2f-af0e-dd9f4e1e5032}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Models\Storage">
+      <UniqueIdentifier>{2bb42ddc-5420-4902-820b-4269d7ed06f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Models\Book">
+      <UniqueIdentifier>{5c176472-1593-4a5d-a0be-9118f99766a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Models\Book">
+      <UniqueIdentifier>{0d581bf2-8e4d-4cb8-b600-84e6d025ef7a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\Models\Utils">
+      <UniqueIdentifier>{6af91d93-68a8-4425-86f5-d206af796a19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Models\Utils">
+      <UniqueIdentifier>{f3003b9e-6b39-4831-b48d-d987d779abb1}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Models\myList.cpp">
-      <Filter>Src\Models</Filter>
-    </ClCompile>
-    <ClCompile Include="Models\Record.cpp">
-      <Filter>Src\Models</Filter>
-    </ClCompile>
     <ClCompile Include="Models\Storage\HashTable.cpp">
       <Filter>Src\Models\Storage</Filter>
     </ClCompile>
@@ -36,19 +57,90 @@
     <ClCompile Include="Models\Storage\IStorage.cpp">
       <Filter>Src\Models\Storage</Filter>
     </ClCompile>
-    <ClCompile Include="Controller\controller.cpp">
-      <Filter>Src\Controller</Filter>
-    </ClCompile>
     <ClCompile Include="View\mainwindow.hpp">
       <Filter>Src\View</Filter>
     </ClCompile>
     <ClCompile Include="main.cpp">
       <Filter>Src</Filter>
     </ClCompile>
+    <ClCompile Include="Panels.hpp">
+      <Filter>Src\View</Filter>
+    </ClCompile>
+    <ClCompile Include="Models\IRecord.cpp">
+      <Filter>Src\Models\Book</Filter>
+    </ClCompile>
+    <ClCompile Include="Array.cpp">
+      <Filter>Src\Models\Book</Filter>
+    </ClCompile>
+    <ClCompile Include="Models\myList.cpp">
+      <Filter>Src\Models\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="IComponent.cpp">
+      <Filter>Src\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="IBook.h">
+      <Filter>include\Models\Book</Filter>
+    </ClCompile>
+    <ClCompile Include="DishParser.cpp">
+      <Filter>Src\Models\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="DataMediator.cpp">
+      <Filter>Src\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderParser.cpp">
+      <Filter>Src\Models\Utils</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Image Include="..\resourses\kit.ico">
       <Filter>resources</Filter>
     </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="IMediator.h">
+      <Filter>include\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="IStorage.h">
+      <Filter>include\Models\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="AVL-tree.h">
+      <Filter>include\Models\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="HashTable.h">
+      <Filter>include\Models\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="Добавить сюда ещё.h">
+      <Filter>include\View</Filter>
+    </ClInclude>
+    <ClInclude Include="Array.h">
+      <Filter>include\Models\Book</Filter>
+    </ClInclude>
+    <ClInclude Include="IRecord.h">
+      <Filter>include\Models\Book</Filter>
+    </ClInclude>
+    <ClInclude Include="IComponent.h">
+      <Filter>include\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="IParser.h">
+      <Filter>include\Models\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="IButton.h">
+      <Filter>include\View</Filter>
+    </ClInclude>
+    <ClInclude Include="ITextField.h">
+      <Filter>include\View</Filter>
+    </ClInclude>
+    <ClInclude Include="DataMediator.h">
+      <Filter>include\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="IGUI.h">
+      <Filter>include\View</Filter>
+    </ClInclude>
+    <ClInclude Include="DishParser.h">
+      <Filter>include\Models\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="OrderParser.h">
+      <Filter>include\Models\Utils</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

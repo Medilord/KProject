@@ -238,7 +238,7 @@ private:
             
             for (auto iter = root->value->begin(); iter != root->value->end(); iter++) {
                 indexType index = iter->getNode()->getData();
-                if (deleteMatch(index)) {
+                if (deleteMatch(root->value, index)) {
                     root->value->remove(iter);
                 }
             }

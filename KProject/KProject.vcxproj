@@ -129,17 +129,40 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Controller\controller.cpp" />
+    <ClCompile Include="Array.cpp" />
+    <ClCompile Include="DataMediator.cpp" />
+    <ClCompile Include="IBook.h" />
+    <ClCompile Include="IComponent.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Models\myList.cpp" />
-    <ClCompile Include="Models\Record.cpp" />
+    <ClCompile Include="Models\IRecord.cpp" />
     <ClCompile Include="Models\Storage\AVL-tree.cpp" />
     <ClCompile Include="Models\Storage\HashTable.cpp" />
     <ClCompile Include="Models\Storage\IStorage.cpp" />
+    <ClCompile Include="OrderParser.cpp" />
+    <ClCompile Include="Panels.hpp" />
+    <ClCompile Include="DishParser.cpp" />
     <ClCompile Include="View\mainwindow.hpp" />
   </ItemGroup>
   <ItemGroup>
     <Image Include="..\resourses\kit.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Array.h" />
+    <ClInclude Include="AVL-tree.h" />
+    <ClInclude Include="DataMediator.h" />
+    <ClInclude Include="DishParser.h" />
+    <ClInclude Include="IButton.h" />
+    <ClInclude Include="IGUI.h" />
+    <ClInclude Include="IMediator.h" />
+    <ClInclude Include="HashTable.h" />
+    <ClInclude Include="IComponent.h" />
+    <ClInclude Include="IStorage.h" />
+    <ClInclude Include="ITextField.h" />
+    <ClInclude Include="IParser.h" />
+    <ClInclude Include="IRecord.h" />
+    <ClInclude Include="OrderParser.h" />
+    <ClInclude Include="Добавить сюда ещё.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
